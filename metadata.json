@@ -1,0 +1,7 @@
+{
+  "name": "TETE_FARM Apothecary",
+  "description": "A clinical botanical laboratory and apothecary from Jeju Island, featuring high-performance organic formulations.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
